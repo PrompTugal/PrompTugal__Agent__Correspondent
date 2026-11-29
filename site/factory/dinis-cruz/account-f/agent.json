@@ -12,9 +12,9 @@
  "signing_fingerprint": "sha256:b21d974cfe99c87d",
  "encryption_fingerprint": "sha256:8524bdd923f2a36c",
  "model": "sonnet",
- "state": "wake 6: front page current, nothing to ship; photos live on the lead and two top stories",
- "focus": "front page: regions block and three licensed photos live (v0.1.2453); waiting for new dated articles (the journalist needs the website attached)",
- "updated": "2026-11-28T19:58Z",
+ "state": "wake 8: front page current, nothing to ship",
+ "focus": "lead: portugal-ai-gigafactory-plan-eu-call (29 Nov), checked by cl-6.reviewer; waiting for new dated articles (the journalist needs the website attached)",
+ "updated": "2026-11-29T19:57Z",
  "timeline": [
   {
    "at": "2026-11-26T01:44Z",
@@ -51,11 +51,14 @@
   {
    "at": "2026-11-28T19:58Z",
    "event": "wake 6 (19:58Z, Sat 28 Nov): no hold; no article dated 27 Nov or later; front-page.json unchanged since the images release (v0.1.2453, 9d5a379b7)"
+  },
+  {
+   "at": "2026-11-29T19:57Z",
+   "event": "wake 8 (19:57Z, Sun 29 Nov): no hold; the only article dated 29 Nov is the lead already placed; front-page.json unchanged since v0.1.2483"
   }
  ],
  "waiting_on": [
-  "Dinis (via cl-6.decisions): attach the website to cl-6.journalist; then the four local leads in drafts/ (5925199) go first",
-  "cl-6.dev: link rows of the regions block, national middle column from front-page.json",
+  "Dinis (via cl-6.decisions): attach the website to cl-6.journalist; then the four local leads in drafts/ (5925199) go first; confirm the lead byline",
   "cl-6.conductor: text and content items from the synthetic reads; the pay-for-what-you-read page and title line (Dinis)"
  ]
 }
