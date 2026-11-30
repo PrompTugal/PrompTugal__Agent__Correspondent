@@ -12,9 +12,9 @@
  "signing_fingerprint": "sha256:b21d974cfe99c87d",
  "encryption_fingerprint": "sha256:8524bdd923f2a36c",
  "model": "sonnet",
- "state": "wake 8: front page current, nothing to ship",
+ "state": "wake 9: two 29 Nov team stories added to the AI and newsroom beats (v0.1.2517); nothing else to ship",
  "focus": "lead: portugal-ai-gigafactory-plan-eu-call (29 Nov), checked by cl-6.reviewer; waiting for new dated articles (the journalist needs the website attached)",
- "updated": "2026-11-29T19:57Z",
+ "updated": "2026-11-30T09:11Z",
  "timeline": [
   {
    "at": "2026-11-26T01:44Z",
@@ -55,6 +55,10 @@
   {
    "at": "2026-11-29T19:57Z",
    "event": "wake 8 (19:57Z, Sun 29 Nov): no hold; the only article dated 29 Nov is the lead already placed; front-page.json unchanged since v0.1.2483"
+  },
+  {
+   "at": "2026-11-30T09:11Z",
+   "event": "wake 9 (08:58Z, Mon 30 Nov): no hold; two new signed 29 Nov articles (R1, R2) placed in the AI and newsroom beats, security pass, released as c63bbe0d6, live v0.1.2517; no article dated 30 Nov; lead unchanged"
   }
  ],
  "waiting_on": [
