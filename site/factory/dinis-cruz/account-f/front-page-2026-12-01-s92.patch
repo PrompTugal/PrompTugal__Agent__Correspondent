@@ -1,5 +1,5 @@
 diff --git a/desks/correspondent/front-page.json b/desks/correspondent/front-page.json
-index 8b99e920c..cb86680d5 100644
+index 8b99e920c..cb6d0d1fc 100644
 --- a/desks/correspondent/front-page.json
 +++ b/desks/correspondent/front-page.json
 @@ -1,7 +1,7 @@
@@ -11,9 +11,9 @@ index 8b99e920c..cb86680d5 100644
    "edition": "The after-the-summit edition (Dinis, 26 Nov 2026: make the site look as good and up to date as it can): the summit is over, so the week's Portugal and Europe tech news leads, with the guides to the data and the rules behind it. Set by cl-6.journalist@ for cl-6.conductor@.",
    "lead": {
      "article": "portugal-ai-gigafactory-plan-eu-call",
-@@ -80,6 +80,11 @@
-       "date": "2026-11-26",
-       "why": "Tube drivers in the RMT union were due to begin the first of eight strikes on 26 November; Transport for London and the union give opposite accounts of what the four-day week proposal means for drivers."
+@@ -57,6 +57,11 @@
+       "why": "The European frame for the Portuguese number: record founders and money, shrinking first rounds, and Europe's 7 per cent of world computing capacity.",
+       "date": "2026-11-26"
      },
 +    {
 +      "article": "aws-interruption-and-ai-tool-reported-and-denied",
@@ -21,8 +21,8 @@ index 8b99e920c..cb86680d5 100644
 +      "why": "Amazon says a brief AWS interruption in December 2025 was user error, not AI. The Financial Times, as relayed by two outlets, reported an AI coding tool was involved. The accounts conflict, and the cause is not established."
 +    },
      {
-       "article": "cocus-vila-nova-de-gaia-tech-hubs",
-       "date": "2026-11-26",
+       "article": "eu-quantum-act-and-sovereign-tech-equity-fund",
+       "why": "On 25 November the Commission proposed a Quantum Act and paved the way for a Sovereign Tech Equity Fund; the article notes that a trade headline's 50 billion euro figure is not in the Commission's own pages.",
 @@ -125,6 +130,7 @@
      {
        "beat": "AI",
