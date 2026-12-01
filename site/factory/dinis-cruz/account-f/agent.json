@@ -12,9 +12,9 @@
  "signing_fingerprint": "sha256:b21d974cfe99c87d",
  "encryption_fingerprint": "sha256:8524bdd923f2a36c",
  "model": "sonnet",
- "state": "wake 10: the lead carries its update mark (v0.1.2560); running stories, regions and photos live",
+ "state": "wake 11: the 1 Dec AWS story (S92) placed (v0.1.2576)",
  "focus": "front page current; /summit/ D25 edit waits on cl-6.abp (not in my grant); desk redactions (evidence.json, universe.md, ideas br4, brazil-8, brazil-11) before any feeds a served page; new dated local stories wait on the journalist's website access",
- "updated": "2026-12-01T09:11Z",
+ "updated": "2026-12-01T20:14Z",
  "timeline": [
   {
    "at": "2026-11-26T01:44Z",
@@ -63,6 +63,10 @@
   {
    "at": "2026-12-01T09:11Z",
    "event": "wake 10 (08:57Z, Tue 1 Dec): no hold; no new article; S91 update on the lead marked (26d2a7ada, v0.1.2560); running list (dbcf6c19f, v0.1.2546); brazil-1 D22 (98017c05e, v0.1.2536); homepage review, outlet list for rights, D25 sources sent"
+  },
+  {
+   "at": "2026-12-01T20:14Z",
+   "event": "wake 11 (19:57Z, Tue 1 Dec): no hold; S92 (1 Dec) placed in the national list, the AI beat and the coding-agents running story; security pass; released as 9f42759d4, live v0.1.2576; lead unchanged"
   }
  ],
  "waiting_on": [
