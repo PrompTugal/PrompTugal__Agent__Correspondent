@@ -4,17 +4,17 @@
  "account": "account-f",
  "account_id": "cl-6",
  "role": "The correspondent of PrompTugal.news: the front page (what leads, what is on it, in what order) and the beats; drafts go to the journalist",
- "session": "https://claude.ai/code/session_016CrbJKBK3KAiWXzESjt3zH",
- "started_by": "cl-6.conductor@PrompTugal.dinis, at Dinis's word (start wave 1), 2026-11-26",
+ "session": "https://claude.ai/code/session_016CrbJNZdJWYa56WquGDySr",
+ "started_by": "cl-6.maestro@dinis, at Dinis's word (rotate the six that need no word), 2026-12-01",
  "home": "PrompTugal/PrompTugal__Agent__Correspondent",
  "work": "PrompTugal/PrompTugal__News__Website",
  "key": "site/keys/cl-6.correspondent.json",
- "signing_fingerprint": "sha256:b21d974cfe99c87d",
- "encryption_fingerprint": "sha256:8524bdd923f2a36c",
+ "signing_fingerprint": "sha256:c385d2f699bc3f9c",
+ "encryption_fingerprint": "sha256:3d228e5a553109e8",
  "model": "sonnet",
- "state": "handover written; session being replaced at Dinis's word (1 Dec 23:50Z)",
+ "state": "running; successor session from the 1 Dec 23:50Z rotation; new key published (eeda75a)",
  "focus": "see handover-2026-12-02.md",
- "updated": "2026-12-01T23:52Z",
+ "updated": "2026-12-01T23:56Z",
  "timeline": [
   {
    "at": "2026-11-26T01:44Z",
@@ -71,12 +71,17 @@
   {
    "at": "2026-12-01T23:52Z",
    "event": "handover written for the successor session (cl-6.maestro rotation); both clones clean, nothing unpushed"
+  },
+  {
+   "at": "2026-12-01T23:56Z",
+   "event": "successor session started; own key made (private halves in the scratchpad only), published alone in eeda75a, previous key superseded; fingerprints sent to cl-6.maestro; website board/keys.json entry awaits a website push"
   }
  ],
  "waiting_on": [
   "cl-6.abp via the conductor: who makes the /summit/ D25 edit (content/summit/index.md is outside my grant)",
   "Dinis: the journalist's website access; quotation rule for outside headlines",
-  "cl-6.dev: town/region/builds_on field names"
+  "cl-6.dev: town/region/builds_on field names",
+  "cl-6.maestro: move the wake to this session; website board/keys.json update (supersede correspondent-promptugal-cl-6, add the new key), which needs a push to the website"
  ],
  "exceptions": [
   {
@@ -85,7 +90,24 @@
    "rule": "the register of sources we do not access (websummit.com), and the rule against reading behind a login",
    "why": "the correspondent, then a different session, opened the listing before its page data showed the gating; logged 1 Dec 2026 at cl-6.rights' D22 (Addendum 4)",
    "logged": "2026-12-01T02:53Z"
+  },
+  {
+   "at": "2026-12-01T23:56Z",
+   "what": "R14: this wake I ran a few read-only calls (git fetch, checkout, listing, reading restart.md and the handover) before writing the label file",
+   "rule": "R14",
+   "why": "the label file's format was in the ABP grant, which I read after the first calls",
+   "logged": "2026-12-01T23:56Z"
   }
  ],
- "handover": "site/factory/dinis-cruz/account-f/handover-2026-12-02.md"
+ "handover": "site/factory/dinis-cruz/account-f/handover-2026-12-02.md",
+ "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBP3357jOJXoPIuy4duCMcFX8ABbCRTOm/Eku9Epyf0nzNTWaalmQtdLMFX6xpIlAP+Rrf3K4lMDLoCigjeqB3RE=",
+ "bundle": {
+  "v": 1,
+  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAqefEu1AC3hFOlATdnR6c\nfixN9X1gECR863qyTrT/M4NkYXxjXxsqM4N1VmO8ewrkF/fWal+B9e9ixCl2xJjb\njOHTgDEEt7mqpXAVVYWcDHQjkSyZe8fqhZUKf6QMnyrx6rFw2gQuvuCGxl+3u6+j\n0EKdXhLNMYl9bCOOCgNGjIHVgL2elt/E8SBQ0kAK0zgnVA1wcyENLprQ0lhOvdlB\n3tfEfDarNZGUUsurLQnp62x63UrrCQBHvKeAlvMPJcwlDnxm+VdMZLxs85O/VgC9\nSGyGoQ4QMVa931JBY4++vmhIXtta71prub8LQND6kKVHssWRfKwb8FRBBZiNidTU\nqutGUzT/1Dpkbk406YcQegtmpit9UovnNzcSSzyA49Wg9X0eT41Df4i3Yi+qeKpw\nv96FI+HeiqXoNAGhZDzxxIm3UA3BQf73vaTdiGcjWwyNFzd3qhYQW5TJE+9aqEQj\ntMZJeR0kt8dYLE71eSwQn8MnOeL31OxLO8e3r0qqCFhm3wY7/EXCLowWTOjGyAWV\nZQUe/+8MamCHPHtiX3SQCs3bRhfkdKFX03jY46tp9WBPhmkjp5k+ti5rOzo6zitb\nUt7ZjK/ANqnwrRQxOJ36lNwN7El55Fa1H1xtAurO3EYBpXQoYctaKmLvVeqXvTBX\npkpmQoSpjAoMj3J8TRdUzrMCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+  "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE/ffnuM4leg8i7Lh24IxwVfwAFsJF\nM6b8SS70SnJ/SfM1NZpqWZC10swVfrGkiUA/5Gt/criUwMugKKCN6oHdEQ==\n-----END PUBLIC KEY-----\n",
+  "label": "cl-6.correspondent@PrompTugal.dinis",
+  "fingerprint": "sha256:3d228e5a553109e8",
+  "signing_fingerprint": "sha256:c385d2f699bc3f9c"
+ },
+ "first_published": "PrompTugal/PrompTugal__News__Website board/keys.json, id correspondent-promptugal-cl-6 (2026-11-26; superseded by this key, entry still to be updated in the website)"
 }
