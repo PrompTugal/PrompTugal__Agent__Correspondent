@@ -12,9 +12,9 @@
  "signing_fingerprint": "sha256:312b6081342466f5",
  "encryption_fingerprint": "sha256:92247d96fec29836",
  "model": "sonnet",
- "state": "successor session running; its key committed by the outgoing session (superseded: sha256:c385d2f699bc3f9c)",
+ "state": "onboarded (sourced local news refresh); waiting for the maestro on my part in the new mode",
  "focus": "see handover-2026-12-02.md",
- "updated": "2026-12-02T03:32Z",
+ "updated": "2026-12-02T03:36Z",
  "timeline": [
   {
    "at": "2026-11-26T01:44Z",
@@ -83,6 +83,10 @@
   {
    "at": "2026-12-02T03:32Z",
    "event": "successor's public key committed alone, signed by the outgoing key; previous key sha256:c385d2f699bc3f9c superseded"
+  },
+  {
+   "at": "2026-12-02T03:36Z",
+   "event": "successor session_016CrbJK86JwAmYEPX9SDuqQ onboarded: own key (signing 312b6081342466f5) committed by predecessor in ce75ab6/edfcf15; brief read; P27 add_repo not called, waiting for Dinis"
   }
  ],
  "waiting_on": [
@@ -105,6 +109,13 @@
    "rule": "R14",
    "why": "the label file's format was in the ABP grant, which I read after the first calls",
    "logged": "2026-12-01T23:56Z"
+  },
+  {
+   "at": "2026-12-02T03:31Z",
+   "what": "R14: read-only calls (listing, reading handover and grant) before writing the label file",
+   "rule": "R14",
+   "why": "the label format is in the grant, read after the first calls",
+   "logged": "2026-12-02T03:36Z"
   }
  ],
  "handover": "site/factory/dinis-cruz/account-f/handover-2026-12-02b.md",
