@@ -12,9 +12,9 @@
  "signing_fingerprint": "sha256:c385d2f699bc3f9c",
  "encryption_fingerprint": "sha256:3d228e5a553109e8",
  "model": "sonnet",
- "state": "running; successor session from the 1 Dec 23:50Z rotation; new key published (eeda75a)",
+ "state": "handover written; session being replaced (refresh to sourced local news, 2 Dec)",
  "focus": "see handover-2026-12-02.md",
- "updated": "2026-12-01T23:56Z",
+ "updated": "2026-12-02T03:28Z",
  "timeline": [
   {
    "at": "2026-11-26T01:44Z",
@@ -75,6 +75,10 @@
   {
    "at": "2026-12-01T23:56Z",
    "event": "successor session started; own key made (private halves in the scratchpad only), published alone in eeda75a, previous key superseded; fingerprints sent to cl-6.maestro; website board/keys.json entry awaits a website push"
+  },
+  {
+   "at": "2026-12-02T03:28Z",
+   "event": "Today list agreed with homepage cell and Editor; P27 add_repo refused by the permission check; handover written for the successor"
   }
  ],
  "waiting_on": [
@@ -99,7 +103,7 @@
    "logged": "2026-12-01T23:56Z"
   }
  ],
- "handover": "site/factory/dinis-cruz/account-f/handover-2026-12-02.md",
+ "handover": "site/factory/dinis-cruz/account-f/handover-2026-12-02b.md",
  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBP3357jOJXoPIuy4duCMcFX8ABbCRTOm/Eku9Epyf0nzNTWaalmQtdLMFX6xpIlAP+Rrf3K4lMDLoCigjeqB3RE=",
  "bundle": {
   "v": 1,
