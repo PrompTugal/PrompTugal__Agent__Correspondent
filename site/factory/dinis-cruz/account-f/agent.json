@@ -4,17 +4,17 @@
  "account": "account-f",
  "account_id": "cl-6",
  "role": "The correspondent of PrompTugal.news: the front page (what leads, what is on it, in what order) and the beats; drafts go to the journalist",
- "session": "https://claude.ai/code/session_016CrbJNZdJWYa56WquGDySr",
+ "session": "https://claude.ai/code/session_016CrbJK86JwAmYEPX9SDuqQ",
  "started_by": "cl-6.maestro@dinis, at Dinis's word (rotate the six that need no word), 2026-12-01",
  "home": "PrompTugal/PrompTugal__Agent__Correspondent",
  "work": "PrompTugal/PrompTugal__News__Website",
  "key": "site/keys/cl-6.correspondent.json",
- "signing_fingerprint": "sha256:c385d2f699bc3f9c",
- "encryption_fingerprint": "sha256:3d228e5a553109e8",
+ "signing_fingerprint": "sha256:312b6081342466f5",
+ "encryption_fingerprint": "sha256:92247d96fec29836",
  "model": "sonnet",
- "state": "handover written; session being replaced (refresh to sourced local news, 2 Dec)",
+ "state": "successor session running; its key committed by the outgoing session (superseded: sha256:c385d2f699bc3f9c)",
  "focus": "see handover-2026-12-02.md",
- "updated": "2026-12-02T03:28Z",
+ "updated": "2026-12-02T03:32Z",
  "timeline": [
   {
    "at": "2026-11-26T01:44Z",
@@ -79,6 +79,10 @@
   {
    "at": "2026-12-02T03:28Z",
    "event": "Today list agreed with homepage cell and Editor; P27 add_repo refused by the permission check; handover written for the successor"
+  },
+  {
+   "at": "2026-12-02T03:32Z",
+   "event": "successor's public key committed alone, signed by the outgoing key; previous key sha256:c385d2f699bc3f9c superseded"
   }
  ],
  "waiting_on": [
@@ -104,14 +108,14 @@
   }
  ],
  "handover": "site/factory/dinis-cruz/account-f/handover-2026-12-02b.md",
- "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBP3357jOJXoPIuy4duCMcFX8ABbCRTOm/Eku9Epyf0nzNTWaalmQtdLMFX6xpIlAP+Rrf3K4lMDLoCigjeqB3RE=",
+ "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBOWwJs4898BvkYIPR2Qce9kRxRChTeiahuZhrTbzGnB1HYq3GDOB7ay+77/dpYq1g7LtWdAmjYG7BepeTK2EtlM=",
  "bundle": {
   "v": 1,
-  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAqefEu1AC3hFOlATdnR6c\nfixN9X1gECR863qyTrT/M4NkYXxjXxsqM4N1VmO8ewrkF/fWal+B9e9ixCl2xJjb\njOHTgDEEt7mqpXAVVYWcDHQjkSyZe8fqhZUKf6QMnyrx6rFw2gQuvuCGxl+3u6+j\n0EKdXhLNMYl9bCOOCgNGjIHVgL2elt/E8SBQ0kAK0zgnVA1wcyENLprQ0lhOvdlB\n3tfEfDarNZGUUsurLQnp62x63UrrCQBHvKeAlvMPJcwlDnxm+VdMZLxs85O/VgC9\nSGyGoQ4QMVa931JBY4++vmhIXtta71prub8LQND6kKVHssWRfKwb8FRBBZiNidTU\nqutGUzT/1Dpkbk406YcQegtmpit9UovnNzcSSzyA49Wg9X0eT41Df4i3Yi+qeKpw\nv96FI+HeiqXoNAGhZDzxxIm3UA3BQf73vaTdiGcjWwyNFzd3qhYQW5TJE+9aqEQj\ntMZJeR0kt8dYLE71eSwQn8MnOeL31OxLO8e3r0qqCFhm3wY7/EXCLowWTOjGyAWV\nZQUe/+8MamCHPHtiX3SQCs3bRhfkdKFX03jY46tp9WBPhmkjp5k+ti5rOzo6zitb\nUt7ZjK/ANqnwrRQxOJ36lNwN7El55Fa1H1xtAurO3EYBpXQoYctaKmLvVeqXvTBX\npkpmQoSpjAoMj3J8TRdUzrMCAwEAAQ==\n-----END PUBLIC KEY-----\n",
-  "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE/ffnuM4leg8i7Lh24IxwVfwAFsJF\nM6b8SS70SnJ/SfM1NZpqWZC10swVfrGkiUA/5Gt/criUwMugKKCN6oHdEQ==\n-----END PUBLIC KEY-----\n",
+  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAs2bANii0oKPQ7RwDm8gG\nz+Y76OBF/q5bnpTiUFkFHKHeVZOYNzlyHfpP6T136yOW6U7K/YxlmWKem0OaSXze\nA69FREKJUPuMndqE4YAgFXCfUdFPpibPy0tbTgnrRqWLsM65nHif4JAwYaRo2b+K\npsLCktqmWOzotEEXsR+17nKCYaWQAAu55QdGOiL9c59MTxRg3l+IHvoT+iQoOITv\nQw3qv99U4FVAEbOghrDmFrwEezH3ErrZYUkpD+EN4FGuQ23JHnJJSEhTo+oFCnx5\n8TmVeWJ3hCrrkVgY2Yk4UHtYRk+znp32+yl2hqKyWG6B8djqlOBmnlZ/Ss2Y1Ly2\nKjB5ZjB8fB9V0FGEd8Tyy1Ie9+lfz+25FH9Nf+3LlpMk65QZR3sZckhbbVWyBaG4\nSOx9XfZrFUqp7sTFdGlBXrzQX9dzAaurSJVCNePX2jVnbrQc7EXnNAWVQBBr1hTF\nMHdbuzI6h16BUbnX4IuX0ExpPlYS0CYo4HCiVutSPB/ReSUqum4BU/9YnD8RYSNW\nIhoVfYqYCWJu+reoUVc+RXgMKIendb2QIBhEChuZaSxhaPTwgb27HJJb0VpLl6Ih\nGfghRHekJwMvK/OJG+cWW1Khqj6YkJfV5cFckcKZd8LY/9Bbj8XJmA6/60f8XBVX\nRQ6fNcoUhly4fAIvPHM4k7ECAwEAAQ==\n-----END PUBLIC KEY-----\n",
+  "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE5bAmzjz3wG+Rgg9HZBx72RHFEKFN\n6JqG5mGtNvMacHUdircYM4HtrL7vv92lirWDsu1Z0CaNgbsF6l5MrYS2Uw==\n-----END PUBLIC KEY-----\n",
   "label": "cl-6.correspondent@PrompTugal.dinis",
-  "fingerprint": "sha256:3d228e5a553109e8",
-  "signing_fingerprint": "sha256:c385d2f699bc3f9c"
+  "fingerprint": "sha256:92247d96fec29836",
+  "signing_fingerprint": "sha256:312b6081342466f5"
  },
  "first_published": "PrompTugal/PrompTugal__News__Website board/keys.json, id correspondent-promptugal-cl-6 (2026-11-26; superseded by this key, entry still to be updated in the website)"
 }
